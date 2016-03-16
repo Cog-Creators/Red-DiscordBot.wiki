@@ -7,9 +7,9 @@ You will be asked what modules to load during the initial configuration and when
 You (owner) can load, unload and restart modules on the fly.  
 
 Examples:  
-`!load cogs.audio`  
-`!unload cogs.general`  
-`!restart cogs.streams`  
+`!load audio`  
+`!unload general`  
+`!restart streams`  
 
 Cogs are contained in the cogs folder. Adding a new one (that isn't included in the official updates) is just a matter of dropping it in the folder and loading it.
 
