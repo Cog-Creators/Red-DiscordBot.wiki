@@ -28,7 +28,7 @@ Your current directory must the bot's root folder (where red.py is). Run it from
 
 `ImportError: No module named 'discord'`
 
-Your discord.py wasn't installed. Make sure you instal with a command prompt and admin rights.
+Your discord.py wasn't installed. Make sure you install with a command prompt and admin rights.
 
 `SyntaxError: invalid syntax`
 
