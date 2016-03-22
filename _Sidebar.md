@@ -2,5 +2,5 @@
   * [Windows](https://github.com/Twentysix26/Red-DiscordBot/wiki#windows)
   * [Linux](https://github.com/Twentysix26/Red-DiscordBot/wiki#linux)
   * [Mac](https://github.com/Twentysix26/Red-DiscordBot/wiki#mac)
-  * [How to use](https://github.com/Twentysix26/Red-DiscordBot/wiki#how-to-use)
+* [How to use](https://github.com/Twentysix26/Red-DiscordBot/wiki#how-to-use)
 * [Common issues](https://github.com/Twentysix26/Red-DiscordBot/wiki#common-issues)
