@@ -19,6 +19,10 @@ For announcements, help and general chat, [join the official server](https://dis
 
 * [How to install on Linux, general steps](https://github.com/Twentysix26/Red-DiscordBot/wiki/Installing-on-Linux)
 
+###Mac
+
+* [How to install on Mac](https://github.com/Twentysix26/Red-DiscordBot/wiki/Installing-on-Mac)
+
 ## How to use
 
 * [Some general tips](https://github.com/Twentysix26/Red-DiscordBot/wiki/General-tips)
