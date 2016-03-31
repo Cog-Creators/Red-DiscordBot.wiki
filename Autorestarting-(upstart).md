@@ -1,3 +1,5 @@
+**NOTE: Before doing this, start it at least once and do the configuration.**  
+
 How to make it auto restart in case of crash, using Upstart. This guide assumes you used the Linux guide to install Red.
 
 `sudo nano /etc/init/red.conf`
