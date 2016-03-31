@@ -1,4 +1,4 @@
-**NOTE: Before doing this, start it at least once and do the configuration.**  
+**NOTE: Before doing this, start it at least once and do the configuration process.**  
 
 How to make it auto restart in case of crash, using Upstart. This guide assumes you used the Linux guide to install Red.
 
