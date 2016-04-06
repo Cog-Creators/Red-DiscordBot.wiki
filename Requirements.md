@@ -1,6 +1,6 @@
 # Installing Red's requirements  
 ###Software
-- [Install Python](https://www.python.org/downloads/). Red **needs** 3.5.0 or superior. Remember to check ["Add python to path"](http://i.imgur.com/SJ6ND4w.jpg).  
+- [Install Python](https://www.python.org/downloads/). Red **needs** 3.5.0 or superior. Remember to check ["Add python to path"](http://i.imgur.com/dfsaVLx.png).  
 
 - [Install Git](https://git-scm.com/download/win), don't forget to check ["Use Git from the Windows Command Prompt"](http://i.imgur.com/guis7EE.png)  
 
