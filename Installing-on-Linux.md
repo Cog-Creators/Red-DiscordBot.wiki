@@ -16,7 +16,7 @@ sudo apt-get install git
 ```
 ###Python 3.5
 ```
-sudo apt-get install python3.5 -y
+sudo apt-get install python3.5-dev -y
 ```
 ###Pip
 ```
