@@ -36,3 +36,7 @@ For announcements, help and general chat, [join the official server](https://dis
 ## Common issues  
 For installation and general issues:
 * [Troubleshooting](https://github.com/Twentysix26/Red-DiscordBot/wiki/Troubleshooting)
+
+## Cogs  
+
+* [Publishing cogs](https://github.com/Twentysix26/Red-DiscordBot/wiki/Publishing-your-cog)
