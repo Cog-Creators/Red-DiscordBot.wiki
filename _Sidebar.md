@@ -1,1 +1,1 @@
-* [New docs](https://twentysix26.github.io/Red-Docs/))
+* [New docs](https://twentysix26.github.io/Red-Docs/)
