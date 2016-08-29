@@ -1,3 +1,5 @@
+# ***THIS IS NOT THE WIKI YOU'RE LOOKING FOR!*** For the current wiki go [here](https://twentysix26.github.io/Red-Docs/)
+
 ###How to try out the new version:
 
 [These steps](https://github.com/Twentysix26/Red-DiscordBot/wiki/Installing-with-git) are still valid, except the git clone line. 
